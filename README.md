@@ -6,7 +6,7 @@
 
 ### На столе у батракана
 
-📂 В работе — [Compressify](https://compressify.pro) и **Nodle**  
+📂 В работе — [Compressify](https://compressify.pro) и **Kilson**  
 📖 На изучении — [FastAPI](https://fastapi.tiangolo.com/)  
 📬 Для корреспонденции — [@sherhn](https://github.com/sherhn)
 
